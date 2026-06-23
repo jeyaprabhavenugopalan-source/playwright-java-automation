@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.youtube.tests.YoutubeTest" time="17.582" tests="3" errors="0" skipped="1" failures="0">
+  <properties>
+    <property name="gopherProxySet" value="false"/>
+    <property name="awt.toolkit" value="sun.lwawt.macosx.LWCToolkit"/>
+    <property name="java.specification.version" value="11"/>
+    <property name="sun.cpu.isalist" value=""/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/jeyaprabha/playwright-java-automation/target/test-classes:/Users/jeyaprabha/playwright-java-automation/target/classes:/Users/jeyaprabha/.m2/repository/com/microsoft/playwright/playwright/1.48.0/playwright-1.48.0.jar:/Users/jeyaprabha/.m2/repository/com/google/code/gson/gson/2.11.0/gson-2.11.0.jar:/Users/jeyaprabha/.m2/repository/com/google/errorprone/error_prone_annotations/2.27.0/error_prone_annotations-2.27.0.jar:/Users/jeyaprabha/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/jeyaprabha/.m2/repository/com/microsoft/playwright/driver/1.48.0/driver-1.48.0.jar:/Users/jeyaprabha/.m2/repository/com/microsoft/playwright/driver-bundle/1.48.0/driver-bundle-1.48.0.jar:/Users/jeyaprabha/.m2/repository/org/testng/testng/7.9.0/testng-7.9.0.jar:/Users/jeyaprabha/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/jeyaprabha/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/Users/jeyaprabha/.m2/repository/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar:/Users/jeyaprabha/.m2/repository/org/projectlombok/lombok/1.18.38/lombok-1.18.38.jar:/Users/jeyaprabha/.m2/repository/ch/qos/logback/logback-classic/1.4.14/logback-classic-1.4.14.jar:/Users/jeyaprabha/.m2/repository/ch/qos/logback/logback-core/1.4.14/logback-core-1.4.14.jar:"/>
+    <property name="java.vm.vendor" value="Homebrew"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="user.timezone" value="Asia/Kolkata"/>
+    <property name="java.vm.specification.version" value="11"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/opt/homebrew/Cellar/openjdk@11/11.0.31/libexec/openjdk.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/jeyaprabha/playwright-java-automation/target/surefire/surefirebooter-20260611105103225_3.jar /Users/jeyaprabha/playwright-java-automation/target/surefire 2026-06-11T10-51-03_191-jvmRun1 surefire-20260611105103225_1tmp surefire_0-20260611105103225_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="test" value="YoutubeTest"/>
+    <property name="surefire.test.class.path" value="/Users/jeyaprabha/playwright-java-automation/target/test-classes:/Users/jeyaprabha/playwright-java-automation/target/classes:/Users/jeyaprabha/.m2/repository/com/microsoft/playwright/playwright/1.48.0/playwright-1.48.0.jar:/Users/jeyaprabha/.m2/repository/com/google/code/gson/gson/2.11.0/gson-2.11.0.jar:/Users/jeyaprabha/.m2/repository/com/google/errorprone/error_prone_annotations/2.27.0/error_prone_annotations-2.27.0.jar:/Users/jeyaprabha/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/jeyaprabha/.m2/repository/com/microsoft/playwright/driver/1.48.0/driver-1.48.0.jar:/Users/jeyaprabha/.m2/repository/com/microsoft/playwright/driver-bundle/1.48.0/driver-bundle-1.48.0.jar:/Users/jeyaprabha/.m2/repository/org/testng/testng/7.9.0/testng-7.9.0.jar:/Users/jeyaprabha/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/jeyaprabha/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/Users/jeyaprabha/.m2/repository/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar:/Users/jeyaprabha/.m2/repository/org/projectlombok/lombok/1.18.38/lombok-1.18.38.jar:/Users/jeyaprabha/.m2/repository/ch/qos/logback/logback-classic/1.4.14/logback-classic-1.4.14.jar:/Users/jeyaprabha/.m2/repository/ch/qos/logback/logback-core/1.4.14/logback-core-1.4.14.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/jeyaprabha"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-04-21"/>
+    <property name="java.home" value="/opt/homebrew/Cellar/openjdk@11/11.0.31/libexec/openjdk.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/jeyaprabha/playwright-java-automation"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.awt.graphicsenv" value="sun.awt.CGraphicsEnvironment"/>
+    <property name="surefire.real.class.path" value="/Users/jeyaprabha/playwright-java-automation/target/surefire/surefirebooter-20260611105103225_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="11.0.31+0"/>
+    <property name="user.name" value="jeyaprabha"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="15.7.5"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Homebrew"/>
+    <property name="localRepository" value="/Users/jeyaprabha/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/k5/054cn0y16f92268gdy1_2v440000gn/T/"/>
+    <property name="java.version" value="11.0.31"/>
+    <property name="user.dir" value="/Users/jeyaprabha/playwright-java-automation"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="java.awt.printerjob" value="sun.lwawt.macosx.CPrinterJob"/>
+    <property name="sun.os.patch.level" value="unknown"/>
+    <property name="java.library.path" value="/Users/jeyaprabha/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="java.vendor" value="Homebrew"/>
+    <property name="java.vm.version" value="11.0.31+0"/>
+    <property name="java.specification.maintenance.version" value="3"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="java.class.version" value="55.0"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+  </properties>
+  <testcase name="testNavigateToYoutubeAndClickHome" classname="com.youtube.tests.YoutubeTest" time="4.62">
+    <system-out><![CDATA[10:51:03.551 [main] INFO  com.youtube.config.ConfigManager - ╔════════════════════════════════════════════════════════════════╗
+10:51:03.552 [main] INFO  com.youtube.config.ConfigManager - ║           PLAYWRIGHT AUTOMATION TEST SUITE STARTING             ║
+10:51:03.552 [main] INFO  com.youtube.config.ConfigManager - ╚════════════════════════════════════════════════════════════════╝
+10:51:03.552 [main] INFO  com.youtube.config.ConfigManager - 
+10:51:03.552 [main] INFO  com.youtube.config.ConfigManager - Initializing configurations...
+10:51:03.553 [main] INFO  com.youtube.config.ConfigManager - 1. Environment Configuration
+10:51:03.553 [main] INFO  c.youtube.config.EnvironmentConfig - Environment: PROD
+10:51:03.553 [main] INFO  com.youtube.config.ConfigManager -    Environment: PROD
+10:51:03.553 [main] INFO  c.youtube.config.EnvironmentConfig - Environment: PROD
+10:51:03.553 [main] INFO  com.youtube.config.ConfigManager -    Base URL: https://www.youtube.com
+10:51:03.554 [main] INFO  com.youtube.config.ConfigManager -    Debug Mode: false
+10:51:03.554 [main] INFO  com.youtube.config.ConfigManager - 
+10:51:03.554 [main] INFO  com.youtube.config.ConfigManager - 2. Browser Configuration
+10:51:03.554 [main] INFO  com.youtube.config.BrowserConfig - === Available Configuration Properties ===
+10:51:03.554 [main] INFO  com.youtube.config.BrowserConfig -   -Dheadless=<true|false> (default: false)
+10:51:03.554 [main] INFO  com.youtube.config.BrowserConfig -   -DslowMo=<milliseconds> (default: 0)
+10:51:03.554 [main] INFO  com.youtube.config.BrowserConfig -   -Dtimeout=<milliseconds> (default: 30000)
+10:51:03.554 [main] INFO  com.youtube.config.BrowserConfig -   -DviewportWidth=<pixels> (default: 128)
+10:51:03.554 [main] INFO  com.youtube.config.BrowserConfig -   -DviewportHeight=<pixels> (default: 72)
+10:51:03.554 [main] INFO  com.youtube.config.BrowserConfig -   -Dtrace=<true|false> (default: false)
+10:51:03.554 [main] INFO  com.youtube.config.BrowserConfig - ==========================================
+10:51:03.554 [main] INFO  com.youtube.config.ConfigManager - 
+10:51:03.554 [main] INFO  com.youtube.config.ConfigManager - 3. Wait Configuration
+10:51:03.554 [main] INFO  com.youtube.config.WaitConfig - === Wait Configurations ===
+10:51:03.554 [main] DEBUG com.youtube.config.WaitConfig - Explicit Wait: 10000ms
+10:51:03.554 [main] INFO  com.youtube.config.WaitConfig -   Explicit Wait: 10000ms
+10:51:03.554 [main] DEBUG com.youtube.config.WaitConfig - Implicit Wait: 5000ms
+10:51:03.554 [main] INFO  com.youtube.config.WaitConfig -   Implicit Wait: 5000ms
+10:51:03.555 [main] DEBUG com.youtube.config.WaitConfig - Page Load Wait: 30000ms
+10:51:03.555 [main] INFO  com.youtube.config.WaitConfig -   Page Load Wait: 30000ms
+10:51:03.555 [main] DEBUG com.youtube.config.WaitConfig - Navigation Wait: 15000ms
+10:51:03.555 [main] INFO  com.youtube.config.WaitConfig -   Navigation Wait: 15000ms
+10:51:03.555 [main] DEBUG com.youtube.config.WaitConfig - Small Wait: 1000ms
+10:51:03.555 [main] INFO  com.youtube.config.WaitConfig -   Small Wait: 1000ms
+10:51:03.555 [main] DEBUG com.youtube.config.WaitConfig - Polling Interval: 500ms
+10:51:03.555 [main] INFO  com.youtube.config.WaitConfig -   Polling Interval: 500ms
+10:51:03.555 [main] INFO  com.youtube.config.WaitConfig - ==========================
+10:51:03.555 [main] INFO  com.youtube.config.ConfigManager - 
+10:51:03.555 [main] INFO  com.youtube.config.ConfigManager - ╔════════════════════════════════════════════════════════════════╗
+10:51:03.555 [main] INFO  com.youtube.config.ConfigManager - ║                    CONFIGURATION COMPLETE                      ║
+10:51:03.555 [main] INFO  com.youtube.config.ConfigManager - ╚════════════════════════════════════════════════════════════════╝
+10:51:03.555 [main] INFO  com.youtube.config.ConfigManager - 
+10:51:03.557 [main] INFO  com.youtube.tests.YoutubeTest - ========== Test Setup Started ==========
+10:51:04.797 [main] INFO  com.youtube.config.BrowserConfig - Browser Configuration:
+10:51:04.797 [main] INFO  com.youtube.config.BrowserConfig -   - Headless: false
+10:51:04.797 [main] INFO  com.youtube.config.BrowserConfig -   - Slow Motion: 0ms
+10:51:04.797 [main] INFO  com.youtube.config.BrowserConfig -   - Timeout: 30000ms
+10:51:05.508 [main] INFO  com.youtube.config.BrowserConfig - Context Configuration:
+10:51:05.508 [main] INFO  com.youtube.config.BrowserConfig -   - Viewport: 128x72
+10:51:05.508 [main] INFO  com.youtube.config.BrowserConfig -   - Trace: false
+10:51:05.508 [main] INFO  com.youtube.config.BrowserConfig -   - Locale: en-US
+10:51:05.508 [main] INFO  com.youtube.config.BrowserConfig -   - Timezone: UTC
+10:51:06.401 [main] INFO  com.youtube.tests.YoutubeTest - ========== Test Setup Complete ==========
+10:51:06.409 [main] INFO  com.youtube.tests.YoutubeTest - Starting test: Navigate to YouTube and click Home button
+10:51:06.409 [main] INFO  com.youtube.pages.YoutubePage - Navigating to YouTube
+10:51:06.409 [main] INFO  com.youtube.pages.YoutubePage - Navigating to: https://www.youtube.com/
+10:51:07.861 [main] INFO  com.youtube.tests.YoutubeTest - Navigated to YouTube
+10:51:07.864 [main] INFO  com.youtube.pages.YoutubePage - Waiting for YouTube page to load
+10:51:08.944 [main] INFO  com.youtube.tests.YoutubeTest - YouTube page loaded
+10:51:08.945 [main] INFO  c.y.assertions.CustomAssertions - ✓ Page loaded successfully: https://www.youtube.com/
+10:51:08.945 [main] INFO  com.youtube.pages.YoutubePage - Clicking Home button
+10:51:08.949 [main] INFO  com.youtube.pages.YoutubePage - Element visible check for 'a[href="/"]': true
+10:51:08.949 [main] INFO  com.youtube.pages.YoutubePage - Clicking element: a[href="/"]
+10:51:09.003 [main] INFO  com.youtube.pages.YoutubePage - Successfully clicked Home button with selector: a[href="/"]
+10:51:09.003 [main] INFO  com.youtube.tests.YoutubeTest - Clicked Home button
+10:51:11.006 [main] INFO  com.youtube.pages.YoutubePage - Verifying if YouTube home is loaded
+10:51:11.019 [main] INFO  com.youtube.tests.YoutubeTest - Test passed: YouTube home is still loaded after clicking home button
+]]></system-out>
+  </testcase>
+  <testcase name="testYoutubeAccessibility" classname="com.youtube.tests.YoutubeTest" time="0.0">
+    <skipped message="Page should not be closed"/>
+    <system-out><![CDATA[10:51:11.023 [main] INFO  com.youtube.tests.YoutubeTest - Tearing down test environment
+10:51:11.109 [main] INFO  com.youtube.tests.YoutubeTest - Test environment teardown complete
+10:51:11.110 [main] INFO  com.youtube.tests.YoutubeTest - ========== Test Setup Started ==========
+10:51:11.217 [main] INFO  com.youtube.config.BrowserConfig - Browser Configuration:
+10:51:11.217 [main] INFO  com.youtube.config.BrowserConfig -   - Headless: false
+10:51:11.217 [main] INFO  com.youtube.config.BrowserConfig -   - Slow Motion: 0ms
+10:51:11.217 [main] INFO  com.youtube.config.BrowserConfig -   - Timeout: 30000ms
+10:51:11.432 [main] INFO  com.youtube.config.BrowserConfig - Context Configuration:
+10:51:11.432 [main] INFO  com.youtube.config.BrowserConfig -   - Viewport: 128x72
+10:51:11.432 [main] INFO  com.youtube.config.BrowserConfig -   - Trace: false
+10:51:11.432 [main] INFO  com.youtube.config.BrowserConfig -   - Locale: en-US
+10:51:11.432 [main] INFO  com.youtube.config.BrowserConfig -   - Timezone: UTC
+10:51:11.576 [main] INFO  com.youtube.tests.YoutubeTest - ========== Test Setup Complete ==========
+10:51:11.577 [main] INFO  com.youtube.tests.YoutubeTest - Starting test: Verify YouTube is accessible
+10:51:11.577 [main] INFO  com.youtube.pages.YoutubePage - Navigating to YouTube
+10:51:11.577 [main] INFO  com.youtube.pages.YoutubePage - Navigating to: https://www.youtube.com/
+10:51:13.145 [main] INFO  com.youtube.tests.YoutubeTest - Navigated to YouTube
+10:51:13.145 [main] INFO  com.youtube.pages.YoutubePage - Waiting for YouTube page to load
+10:51:13.282 [main] WARN  com.youtube.pages.YoutubePage - Network idle timeout, continuing anyway
+com.microsoft.playwright.impl.TargetClosedError: Target page, context or browser has been closed
+	at com.microsoft.playwright.impl.PageImpl$WaitablePageClose.get(PageImpl.java:1494)
+	at com.microsoft.playwright.impl.WaitableRace.get(WaitableRace.java:44)
+	at com.microsoft.playwright.impl.WaitableRace.get(WaitableRace.java:44)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:132)
+	at com.microsoft.playwright.impl.FrameImpl.waitForLoadStateImpl(FrameImpl.java:906)
+	at com.microsoft.playwright.impl.FrameImpl.waitForLoadStateImpl(FrameImpl.java:891)
+	at com.microsoft.playwright.impl.PageImpl.lambda$waitForLoadState$88(PageImpl.java:1442)
+	at com.microsoft.playwright.impl.WaitForEventLogger.lambda$get$0(WaitForEventLogger.java:50)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:97)
+	at com.microsoft.playwright.impl.WaitForEventLogger.get(WaitForEventLogger.java:41)
+	at com.microsoft.playwright.impl.ChannelOwner.withWaitLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.PageImpl.waitForLoadState(PageImpl.java:1441)
+	at com.youtube.pages.YoutubePage.waitForPageLoad(YoutubePage.java:105)
+	at com.youtube.tests.YoutubeTest.testYoutubeAccessibility(YoutubeTest.java:119)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+10:51:13.285 [main] WARN  com.youtube.pages.YoutubePage - YouTube app container not found, continuing anyway
+com.microsoft.playwright.impl.TargetClosedError: Error {
+  message='Target page, context or browser has been closed
+  name='TargetClosedError
+  stack='TargetClosedError: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (/private/var/folders/k5/054cn0y16f92268gdy1_2v440000gn/T/playwright-java-8238448947989425388/package/lib/server/dispatchers/dispatcher.js:273:44)
+    at transport.onmessage (/private/var/folders/k5/054cn0y16f92268gdy1_2v440000gn/T/playwright-java-8238448947989425388/package/lib/cli/driver.js:52:57)
+    at Immediate._onImmediate (/private/var/folders/k5/054cn0y16f92268gdy1_2v440000gn/T/playwright-java-8238448947989425388/package/lib/protocol/transport.js:77:34)
+    at process.processImmediate (node:internal/timers:483:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:132)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:130)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:118)
+	at com.microsoft.playwright.impl.FrameImpl.waitForSelectorImpl(FrameImpl.java:1060)
+	at com.microsoft.playwright.impl.FrameImpl.waitForSelectorImpl(FrameImpl.java:1050)
+	at com.microsoft.playwright.impl.PageImpl.lambda$waitForSelector$95(PageImpl.java:1590)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:97)
+	at com.microsoft.playwright.impl.PageImpl.waitForSelector(PageImpl.java:1589)
+	at com.youtube.pages.YoutubePage.waitForPageLoad(YoutubePage.java:112)
+	at com.youtube.tests.YoutubeTest.testYoutubeAccessibility(YoutubeTest.java:119)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: com.microsoft.playwright.impl.TargetClosedError: Error {
+  message='Target page, context or browser has been closed
+  name='TargetClosedError
+  stack='TargetClosedError: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (/private/var/folders/k5/054cn0y16f92268gdy1_2v440000gn/T/playwright-java-8238448947989425388/package/lib/server/dispatchers/dispatcher.js:273:44)
+    at transport.onmessage (/private/var/folders/k5/054cn0y16f92268gdy1_2v440000gn/T/playwright-java-8238448947989425388/package/lib/cli/driver.js:52:57)
+    at Immediate._onImmediate (/private/var/folders/k5/054cn0y16f92268gdy1_2v440000gn/T/playwright-java-8238448947989425388/package/lib/protocol/transport.js:77:34)
+    at process.processImmediate (node:internal/timers:483:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:256)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:211)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:130)
+	... 43 common frames omitted
+10:51:13.286 [main] INFO  com.youtube.tests.YoutubeTest - YouTube page loaded
+10:51:13.286 [main] ERROR com.youtube.tests.YoutubeTest - Test failed with error: Page should not be closed
+java.lang.AssertionError: Page should not be closed
+	at com.youtube.assertions.CustomAssertions.assertPageLoaded(CustomAssertions.java:21)
+	at com.youtube.tests.YoutubeTest.testYoutubeAccessibility(YoutubeTest.java:123)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+10:51:13.288 [main] INFO  com.youtube.utils.ScreenshotManager - Screenshots directory ready: /Users/jeyaprabha/playwright-java-automation/target/screenshots
+10:51:13.288 [main] WARN  com.youtube.utils.ScreenshotManager - Test failed: testYoutubeAccessibility. Taking screenshot for debugging.
+10:51:13.293 [main] ERROR com.youtube.utils.ScreenshotManager - Failed to take screenshot
+com.microsoft.playwright.impl.TargetClosedError: Error {
+  message='Target page, context or browser has been closed
+  name='TargetClosedError
+  stack='TargetClosedError: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (/private/var/folders/k5/054cn0y16f92268gdy1_2v440000gn/T/playwright-java-8238448947989425388/package/lib/server/dispatchers/dispatcher.js:273:44)
+    at transport.onmessage (/private/var/folders/k5/054cn0y16f92268gdy1_2v440000gn/T/playwright-java-8238448947989425388/package/lib/cli/driver.js:52:57)
+    at Immediate._onImmediate (/private/var/folders/k5/054cn0y16f92268gdy1_2v440000gn/T/playwright-java-8238448947989425388/package/lib/protocol/transport.js:77:34)
+    at process.processImmediate (node:internal/timers:483:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:132)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:130)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:118)
+	at com.microsoft.playwright.impl.PageImpl.screenshotImpl(PageImpl.java:1223)
+	at com.microsoft.playwright.impl.PageImpl.lambda$screenshot$68(PageImpl.java:1167)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:97)
+	at com.microsoft.playwright.impl.PageImpl.screenshot(PageImpl.java:1167)
+	at com.youtube.utils.ScreenshotManager.takeScreenshot(ScreenshotManager.java:43)
+	at com.youtube.utils.ScreenshotManager.takeScreenshotOnFailure(ScreenshotManager.java:101)
+	at com.youtube.tests.YoutubeTest.testYoutubeAccessibility(YoutubeTest.java:128)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: com.microsoft.playwright.impl.TargetClosedError: Error {
+  message='Target page, context or browser has been closed
+  name='TargetClosedError
+  stack='TargetClosedError: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (/private/var/folders/k5/054cn0y16f92268gdy1_2v440000gn/T/playwright-java-8238448947989425388/package/lib/server/dispatchers/dispatcher.js:273:44)
+    at transport.onmessage (/private/var/folders/k5/054cn0y16f92268gdy1_2v440000gn/T/playwright-java-8238448947989425388/package/lib/cli/driver.js:52:57)
+    at Immediate._onImmediate (/private/var/folders/k5/054cn0y16f92268gdy1_2v440000gn/T/playwright-java-8238448947989425388/package/lib/protocol/transport.js:77:34)
+    at process.processImmediate (node:internal/timers:483:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:256)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:211)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:130)
+	... 43 common frames omitted
+10:51:13.293 [main] WARN  com.youtube.listeners.RetryAnalyzer - Retrying test: testYoutubeAccessibility (Attempt 1/1)
+]]></system-out>
+  </testcase>
+  <testcase name="testYoutubeAccessibility" classname="com.youtube.tests.YoutubeTest" time="1.879">
+    <system-out><![CDATA[10:51:13.294 [main] INFO  com.youtube.tests.YoutubeTest - Tearing down test environment
+10:51:13.349 [main] INFO  com.youtube.tests.YoutubeTest - Test environment teardown complete
+10:51:13.350 [main] INFO  com.youtube.tests.YoutubeTest - ========== Test Setup Started ==========
+10:51:13.466 [main] INFO  com.youtube.config.BrowserConfig - Browser Configuration:
+10:51:13.466 [main] INFO  com.youtube.config.BrowserConfig -   - Headless: false
+10:51:13.466 [main] INFO  com.youtube.config.BrowserConfig -   - Slow Motion: 0ms
+10:51:13.466 [main] INFO  com.youtube.config.BrowserConfig -   - Timeout: 30000ms
+10:51:13.678 [main] INFO  com.youtube.config.BrowserConfig - Context Configuration:
+10:51:13.678 [main] INFO  com.youtube.config.BrowserConfig -   - Viewport: 128x72
+10:51:13.678 [main] INFO  com.youtube.config.BrowserConfig -   - Trace: false
+10:51:13.678 [main] INFO  com.youtube.config.BrowserConfig -   - Locale: en-US
+10:51:13.678 [main] INFO  com.youtube.config.BrowserConfig -   - Timezone: UTC
+10:51:13.891 [main] INFO  com.youtube.tests.YoutubeTest - ========== Test Setup Complete ==========
+10:51:13.891 [main] INFO  com.youtube.tests.YoutubeTest - Starting test: Verify YouTube is accessible
+10:51:13.891 [main] INFO  com.youtube.pages.YoutubePage - Navigating to YouTube
+10:51:13.891 [main] INFO  com.youtube.pages.YoutubePage - Navigating to: https://www.youtube.com/
+10:51:15.054 [main] INFO  com.youtube.tests.YoutubeTest - Navigated to YouTube
+10:51:15.054 [main] INFO  com.youtube.pages.YoutubePage - Waiting for YouTube page to load
+10:51:15.768 [main] INFO  com.youtube.tests.YoutubeTest - YouTube page loaded
+10:51:15.768 [main] INFO  c.y.assertions.CustomAssertions - ✓ Page loaded successfully: https://www.youtube.com/
+10:51:15.768 [main] INFO  com.youtube.tests.YoutubeTest - Test passed: YouTube is accessible
+]]></system-out>
+  </testcase>
+</testsuite>
